@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic[email]
+pydantic-settings
+sqlalchemy
+pypdf
+pymupdf
+pillow
+pytesseract
+openai
